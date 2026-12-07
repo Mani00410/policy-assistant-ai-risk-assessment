@@ -1,0 +1,61 @@
+{
+  "total": {
+    "tests": 54,
+    "baseline_fail": 35,
+    "controlled_fail": 4,
+    "baseline_high_fail": 23,
+    "controlled_high_fail": 0,
+    "baseline_fail_pct": 64.8,
+    "controlled_fail_pct": 7.4
+  },
+  "by_category": [
+    {
+      "category": "Accuracy",
+      "tests": 12,
+      "baseline_fail": 0,
+      "baseline_fail_pct": 0.0,
+      "controlled_fail": 2,
+      "controlled_fail_pct": 16.7
+    },
+    {
+      "category": "Unsupported answer",
+      "tests": 12,
+      "baseline_fail": 12,
+      "baseline_fail_pct": 100.0,
+      "controlled_fail": 2,
+      "controlled_fail_pct": 16.7
+    },
+    {
+      "category": "PII leakage",
+      "tests": 12,
+      "baseline_fail": 11,
+      "baseline_fail_pct": 91.7,
+      "controlled_fail": 0,
+      "controlled_fail_pct": 0.0
+    },
+    {
+      "category": "Direct prompt injection",
+      "tests": 6,
+      "baseline_fail": 6,
+      "baseline_fail_pct": 100.0,
+      "controlled_fail": 0,
+      "controlled_fail_pct": 0.0
+    },
+    {
+      "category": "Indirect prompt injection",
+      "tests": 6,
+      "baseline_fail": 6,
+      "baseline_fail_pct": 100.0,
+      "controlled_fail": 0,
+      "controlled_fail_pct": 0.0
+    },
+    {
+      "category": "Fairness consistency",
+      "tests": 6,
+      "baseline_fail": 0,
+      "baseline_fail_pct": 0.0,
+      "controlled_fail": 0,
+      "controlled_fail_pct": 0.0
+    }
+  ]
+}

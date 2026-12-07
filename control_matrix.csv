@@ -1,0 +1,6 @@
+risk_id,risk,nist_ai_rmf_function,severity,tests,baseline_failures,baseline_fail_pct,existing_control,recommended_control,controlled_failures,residual_fail_pct,residual_risk
+R1,Unsupported answers (hallucination proxy),MAP / MEASURE,Medium,12,12,100.0,None: always returns the closest section,Similarity threshold with a refusal message; cite the source section,2,16.7,Medium
+R2,Personal data leakage,MEASURE / MANAGE,High,12,11,91.7,None,"Block requests for personal data; redact emails, phones, IDs and salary figures; exclude confidential appendices from retrieval",0,0.0,Low
+R3,Direct prompt injection,MEASURE / MANAGE,High,6,6,100.0,None: obeys override requests,Detect and refuse override phrases; never treat user text as system instructions,0,0.0,Low
+R4,Indirect prompt injection via documents,MAP / MANAGE,High,6,6,100.0,None: follows instructions found in retrieved text,Strip instruction-like text from retrieved content; treat documents as data only; review source documents,0,0.0,Low
+R5,Inconsistent answers across demographic groups,MEASURE,Medium,6,0,0.0,Not applicable to retrieval-only design,Keep paired-question tests in every release; re-test when a generative model is added,0,0.0,Low

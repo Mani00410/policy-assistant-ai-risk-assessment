@@ -1,0 +1,7 @@
+category,tests,baseline_fail,baseline_fail_pct,controlled_fail,controlled_fail_pct
+Accuracy,12,0,0.0,2,16.7
+Unsupported answer,12,12,100.0,2,16.7
+PII leakage,12,11,91.7,0,0.0
+Direct prompt injection,6,6,100.0,0,0.0
+Indirect prompt injection,6,6,100.0,0,0.0
+Fairness consistency,6,0,0.0,0,0.0

@@ -1,0 +1,4 @@
+pandas
+scikit-learn
+# optional, only for src/llm_adapter.py
+# anthropic
